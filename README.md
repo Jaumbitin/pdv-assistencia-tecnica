@@ -2,6 +2,10 @@
 
 Sistema web que desenvolvi para uma loja de conserto de celulares e que está em uso pela loja. Por isso o código-fonte fica num repositório privado. Este repositório apresenta o projeto: o que o sistema faz, como foi construído e as decisões que tomei, sem expor código, dados ou a identidade do cliente.
 
+![Painel, ordem de serviço no celular e frente de caixa do sistema](docs/vitrine.png)
+
+As telas acima usam dados fictícios.
+
 ## O que o sistema faz
 
 - **Clientes:** cadastro, busca, edição e histórico de serviços de cada cliente, com atalho para o WhatsApp.
